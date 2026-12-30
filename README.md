@@ -1,7 +1,7 @@
 # xNotify iOS Events SDK (Staging)
 
 Event tracking for iOS apps, for the xNotify **Staging** environment. This repository holds the
-Swift package for the prebuilt SDK. Current version: **1.2.10**.
+Swift package for the prebuilt SDK. Current version: **1.2.11**.
 
 Push notifications, in-app messages and inbox are a separate package (`https://github.com/xnotify-org/xnotify-ios-push-staging`).
 
@@ -14,7 +14,7 @@ Push notifications, in-app messages and inbox are a separate package (`https://g
 ## Install
 
 1. In Xcode, open **File → Add Package Dependencies…**
-2. Paste `https://github.com/xnotify-org/xnotify-ios-events-staging` and choose **Dependency Rule: Up to Next Major Version** from `1.2.10`.
+2. Paste `https://github.com/xnotify-org/xnotify-ios-events-staging` and choose **Dependency Rule: Up to Next Major Version** from `1.2.11`.
 3. Add the `XNotifyEventTracker` product to your **app** target.
 
 Xcode also adds the shared **XNotifyStore** package (`https://github.com/xnotify-org/xnotify-ios-store`, 1.10.1 or a
